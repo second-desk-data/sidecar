@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="800" viewBox="0 0 1240 800" font-family="Verdana, Arial, sans-serif">
+  <rect x="0" y="0" width="1240" height="800" fill="#ffffff"/>
+  <rect x="6" y="6" width="1228" height="788" fill="none" stroke="#444444" stroke-width="2"/>
+
+  <text x="620" y="42" font-size="27" font-weight="bold" text-anchor="middle" fill="#1a1a1a">SIDECAR Permanent: The Sentry Pair</text>
+  <text x="620" y="68" font-size="14" text-anchor="middle" fill="#444444">An original concept by Jeremy Nicks. Diagram not to scale. No agency endorsement is claimed or implied.</text>
+
+  <!-- conjunction shadow wedge from the Sun -->
+  <polygon points="70,390 1230,299 1230,481" fill="#c0392b" opacity="0.13"/>
+  <line x1="70" y1="390" x2="1230" y2="390" stroke="#c0392b" stroke-width="1" stroke-dasharray="5,5" opacity="0.6"/>
+  <text x="1080" y="380" font-size="13.5" fill="#922b21" text-anchor="middle">Conjunction shadow</text>
+  <text x="1080" y="399" font-size="12" fill="#922b21" text-anchor="middle">a few degrees wide</text>
+
+  <!-- Mars orbit arc, centered on the Sun -->
+  <path d="M 728 97 A 720 720 0 0 1 755 612" fill="none" stroke="#d6a48f" stroke-width="1.5" stroke-dasharray="6,5"/>
+  <text x="742" y="130" font-size="12.5" fill="#a9714b">Mars orbit</text>
+
+  <!-- sentry to Earth links -->
+  <line x1="769" y1="216" x2="-10" y2="320" stroke="#1e8449" stroke-width="3.5"/>
+  <line x1="769" y1="564" x2="-10" y2="460" stroke="#1e8449" stroke-width="2.5" stroke-dasharray="10,6"/>
+  <text x="290" y="205" font-size="13.5" fill="#145a32">Sentry to Earth link, about 2.5 AU, clear of the Sun</text>
+  <text x="330" y="556" font-size="13" fill="#145a32">Aft sentry link, also clear</text>
+  <text x="26" y="300" font-size="13" font-weight="bold" fill="#1a4f9c">To Earth</text>
+
+  <!-- hop 1 from visiting spacecraft to fore sentry -->
+  <line x1="848" y1="405" x2="769" y2="216" stroke="#1e8449" stroke-width="3.5"/>
+  <text x="852" y="300" font-size="13.5" fill="#145a32">Hop 1, about 0.24 AU</text>
+
+  <!-- Sun -->
+  <circle cx="70" cy="390" r="32" fill="#f39c12" opacity="0.25"/>
+  <circle cx="70" cy="390" r="20" fill="#f6b73c" stroke="#d68910" stroke-width="2"/>
+  <text x="70" y="440" font-size="14" font-weight="bold" text-anchor="middle" fill="#7e5109">Sun</text>
+
+  <!-- Mars -->
+  <circle cx="790" cy="390" r="15" fill="#c65a33" stroke="#8f3c1f" stroke-width="1.5"/>
+  <text x="790" y="352" font-size="15" font-weight="bold" text-anchor="middle" fill="#8f3c1f">Mars</text>
+
+  <!-- visiting spacecraft, inside the shadow near Mars -->
+  <rect x="840" y="397" width="16" height="16" fill="#444444" transform="rotate(45 848 405)"/>
+  <text x="880" y="440" font-size="13.5" font-weight="bold" fill="#333333">Visiting spacecraft, any mission,</text>
+  <text x="880" y="458" font-size="12.5" fill="#333333">in the shadow at conjunction</text>
+  <text x="880" y="476" font-size="12.5" fill="#333333">It routes through the clear sentry.</text>
+
+  <!-- fore sentry -->
+  <rect x="761" y="208" width="16" height="16" fill="#e8a33d" stroke="#9c6a14" stroke-width="1.5" transform="rotate(45 769 216)"/>
+  <text x="800" y="200" font-size="14.5" font-weight="bold" fill="#7e5109">Fore sentry</text>
+  <text x="800" y="219" font-size="12.5" fill="#7e5109">leading Mars by 8 to 10 degrees</text>
+
+  <!-- aft sentry -->
+  <rect x="761" y="556" width="16" height="16" fill="#e8a33d" stroke="#9c6a14" stroke-width="1.5" transform="rotate(45 769 564)"/>
+  <text x="800" y="556" font-size="14.5" font-weight="bold" fill="#7e5109">Aft sentry</text>
+  <text x="800" y="575" font-size="12.5" fill="#7e5109">trailing Mars by 8 to 10 degrees</text>
+
+  <!-- notes -->
+  <rect x="40" y="636" width="1160" height="140" fill="#fbfcfe" stroke="#888888" stroke-width="1.5"/>
+  <text x="60" y="664" font-size="14" font-weight="bold" fill="#1a1a1a">Standing infrastructure, not a single mission accessory</text>
+  <text x="60" y="688" font-size="13" fill="#333333">The two sentries hold station in Mars orbit year after year, bracketing the planet like lighthouses bracketing a harbor.</text>
+  <text x="60" y="710" font-size="13" fill="#333333">They belong to no single mission. Every Mars spacecraft routes through whichever sentry stands outside the shadow,</text>
+  <text x="60" y="732" font-size="13" fill="#333333">and conjunction returns about every 26 months, forever. If traffic grows, more sentries spaced along the orbit</text>
+  <text x="60" y="754" font-size="13" fill="#333333">turn the pair into a ring with a node always in range. Angles are widened in this drawing for clarity.</text>
+</svg>
