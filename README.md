@@ -36,3 +36,10 @@ Hop one still crosses the corona, so the claim is continuous contact, not full s
 ## At light year scale
 
 Nothing known to physics carries a usable message faster than light, and entanglement cannot transmit information by itself. At interstellar distance the sentry idea becomes a ladder of relay probes carrying messages by store and forward, where what can be engineered is bandwidth, reliability, and autonomy, never speed. The principle survives the scaling because it was never about the Sun. It is about placing a patient machine where the direct path fails, and letting it carry the message the rest of the way.
+
+
+## More from Second Desk
+
+- Data catalog and marketplace, 203,545 listings across 32 families: https://seconddesk.onrender.com
+- US business filings API, 5.8 million plus records, plans and keys on the site: https://seconddesk.onrender.com
+- Everything I publish, in one place: https://github.com/second-desk-data
